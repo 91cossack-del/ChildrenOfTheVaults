@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Навігація</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start; /* Кнопки вгорі */
+            background-image: url('pip.png'); /* ЗАМІНИТИ НА ШЛЯХ ДО ВАШОГО ФОТО */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px 10px;
+            border: 5px double #CCCCCC; /* Подвійна світло-сіра рамка */
+            background-color: rgba(0, 0, 0, 0.7); /* Напівпрозорий фон */
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column; /* Кнопки стовпчиком */
+            gap: 15px;
+        }
+        .nav-btn {
+            display: block; /* Займає всю ширину контейнера */
+            padding: 15px 10px;
+            background-color: #333333; /* Темний фон кнопки */
+            border-radius: 20px; /* Заокруглена форма */
+            text-decoration: none;
+            text-align: center;
+            font-family: Fantasy, cursive;
+            font-size: 24px;
+            color: #66FFFF; /* 6FF */
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .nav-btn:hover {
+            background-color: #555555;
+            transform: scale(1.02);
+        }
+        /* Адаптація для мобільних пристроїв */
+        @media (max-width: 600px) {
+            body { align-items: center; }
+            .container { 
+                padding: 10px; 
+                margin-top: 10vh; /* Зсув до центру, якщо не `align-items: flex-start` */
+            }
+            .nav-btn { font-size: 20px; padding: 12px 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="page3.html" class="nav-btn">Сбори та побірництво</a>
+        <a href="page4.html" class="nav-btn">Інформ сторінка</a>
+        <a href="page5.html" class="nav-btn">Коментарі та побажання</a>
+        <a href="page6.html" class="nav-btn">ЧАТ</a>
+    </div>
+</body>
+</html>

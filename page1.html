@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна - Діти Підземелля</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url('pip.png'); /* ЗАМІНИТИ НА ШЛЯХ ДО ВАШОГО ФОТО */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+            border: 5px double #CCCCCC; /* Подвійна світло-сіра рамка */
+            background-color: rgba(0, 0, 0, 0.6); /* Напівпрозорий фон для читабельності */
+            color: white;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .text-1, .text-2 {
+            font-family: 'Algerian', serif; /* Algerian або запасний шрифт */
+            color: #FF9900; /* F90 */
+            margin-bottom: 10px;
+        }
+        .text-1 {
+            font-size: 3em; /* Адаптивний розмір */
+        }
+        .text-2 {
+            font-size: 1.5em; /* Адаптивний розмір */
+            margin-bottom: 50px;
+        }
+        .text-3 {
+            font-family: 'Arial Black', sans-serif;
+            font-size: 72px;
+            color: #FF3300; /* F30 */
+            margin-top: 50px;
+            word-break: break-word; /* Для мобільного адаптування */
+        }
+        .next-btn {
+            display: inline-block;
+            margin: 30px auto;
+            padding: 15px 30px;
+            background-color: #FF9900;
+            border-radius: 25px; /* Заокруглені краї */
+            text-decoration: none;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+        .next-btn:hover {
+            background-color: #CC7A00;
+        }
+        /* Адаптація для мобільних пристроїв */
+        @media (max-width: 600px) {
+            .text-1 { font-size: 2.5em; }
+            .text-2 { font-size: 1.2em; }
+            .text-3 { font-size: 40px; } /* Зменшення розміру для мобільних */
+            .container { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="text-1">Вітаємо діти підземелля!!!</h1>
+        <p class="text-2">місце для сильних духом!</p>
+        
+        <a href="page2.html" class="next-btn">
+            &rarr; </a>
+
+        <h2 class="text-3">КАЦАПАМ ВХІД ЗАБОРОНЕНО!!!</h2>
+    </div>
+</body>
+</html>

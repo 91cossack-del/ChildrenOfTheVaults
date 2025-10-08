@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Побори</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: sans-serif;
+            min-height: 100vh;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+            border: 5px double #CCCCCC; /* Подвійна світло-сіра рамка */
+            box-sizing: border-box;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 0;
+            color: #333;
+        }
+        .editable-block {
+            width: 100%;
+            min-height: 300px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            box-sizing: border-box;
+            overflow-y: auto;
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            color: black;
+        }
+        /* Адаптація для мобільних пристроїв */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 10px; }
+            .editable-block { min-height: 200px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Побори</h1>
+        
+        <div class="editable-block" contenteditable="true">
+            Введіть тут інформацію про збори та побірництво.
+            <p style="font-style: italic;">(Цей блок доступний для редагування в браузері)</p>
+            <p><strong>Інструкції:</strong></p>
+            <ul>
+                <li>Сума: [вкажіть суму]</li>
+                <li>Призначення: [опишіть призначення]</li>
+                <li>Термін: [вкажіть дату]</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

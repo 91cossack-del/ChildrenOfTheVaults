@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Інформаційна сторінка</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: sans-serif;
+            min-height: 100vh;
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 20px;
+            border: 5px double #CCCCCC; /* Подвійна світло-сіра рамка */
+            box-sizing: border-box;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 0;
+            color: #333;
+        }
+        .editable-page {
+            width: 100%;
+            min-height: calc(100vh - 120px); /* Приблизно на всю сторінку */
+            padding: 15px;
+            border: 1px solid #ccc;
+            background-color: #fff;
+            box-sizing: border-box;
+            overflow-y: auto;
+            font-family: 'Times New Roman', serif;
+            font-size: 14px;
+            color: black;
+        }
+        /* Адаптація для мобільних пристроїв */
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .container { padding: 10px; }
+            .editable-page { min-height: 60vh; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Інформ сторінка</h1>
+        
+        <div class="editable-page" contenteditable="true">
+            <p>Тут можна розмістити важливі новини, оголошення та загальну інформацію.</p>
+            <p>Цей блок займає значну частину сторінки і доступний для редагування.</p>
+            <ul>
+                <li>Пункт 1</li>
+                <li>Пункт 2</li>
+                <li>Пункт 3</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
